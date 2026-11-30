@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-26 11:13 UTC",
+ "generated": "2026-11-30 11:32 UTC",
  "count": 166,
  "bench": {
   "eci": {
    "label": "ECI",
    "name": "Epoch Capabilities Index",
    "url": "https://epoch.ai/benchmarks",
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "n": 30
   },
   "arena": {
@@ -1095,7 +1095,7 @@
    "arena_as": "Trinity Large Preview",
    "arena_votes": 30926,
    "avg_n": 1,
-   "avg": 44.6
+   "avg": 44.7
   },
   {
    "vendor": "BharatGen",
@@ -1886,7 +1886,7 @@
    "arena_as": "DeepSeek-R1 (0528)",
    "arena_votes": 18147,
    "avg_n": 2,
-   "avg": 57.0
+   "avg": 57.1
   },
   {
    "vendor": "DeepSeek",
@@ -2026,10 +2026,10 @@
    "hf_params": 685.4,
    "license": "mit",
    "notes": "在 V3.1-Terminus 的 MLA 上加了 DSA 索引器。",
-   "eci": 146.3,
+   "eci": 146.2,
    "eci_ci": [
     144.7,
-    147.8
+    147.7
    ],
    "eci_as": "DeepSeek-V3.2",
    "arena": 1425,
@@ -2172,8 +2172,8 @@
    "notes": null,
    "eci": 154.4,
    "eci_ci": [
-    152.6,
-    156.4
+    152.5,
+    156.5
    ],
    "eci_as": "DeepSeek V4 Flash 0731",
    "arena": 1436,
@@ -2184,7 +2184,7 @@
    "arena_as": "DeepSeek-V4-Flash",
    "arena_votes": 51186,
    "avg_n": 2,
-   "avg": 79.2
+   "avg": 79.3
   },
   {
    "vendor": "DeepSeek",
@@ -2317,7 +2317,7 @@
    "eci": 156.0,
    "eci_ci": [
     154.1,
-    158.1
+    158.0
    ],
    "eci_as": "DeepSeek V4 Pro 0813",
    "arena": 1464,
@@ -2328,7 +2328,7 @@
    "arena_as": "DeepSeek-V4-Pro (High, 20260813)",
    "arena_votes": 9529,
    "avg_n": 2,
-   "avg": 88.2
+   "avg": 88.4
   },
   {
    "vendor": "DeepSeek",
@@ -2575,8 +2575,8 @@
    "notes": "另有 196B Engram；激活取 decode 的 16B（prefill 8B）。",
    "eci": 159.4,
    "eci_ci": [
-    157.1,
-    161.9
+    157.2,
+    161.8
    ],
    "eci_as": "DeepSeek V4.1 Flash 1017",
    "arena": 1474,
@@ -2587,7 +2587,7 @@
    "arena_as": "DeepSeek-V4.1-Flash-20260910 (Max)",
    "arena_votes": 13471,
    "avg_n": 2,
-   "avg": 95.3
+   "avg": 95.5
   },
   {
    "vendor": "ERNIE",
@@ -3502,7 +3502,7 @@
    "arena_as": "GLM-4.5-Air",
    "arena_votes": 30590,
    "avg_n": 1,
-   "avg": 41.7
+   "avg": 41.8
   },
   {
    "vendor": "GLM",
@@ -3634,10 +3634,10 @@
    "hf_params": 358.3,
    "license": "mit",
    "notes": null,
-   "eci": 143.3,
+   "eci": 143.4,
    "eci_ci": [
-    141.4,
-    145.3
+    141.5,
+    145.2
    ],
    "eci_as": "GLM-4.7",
    "arena": 1441,
@@ -3648,7 +3648,7 @@
    "arena_as": "GLM-4.7",
    "arena_votes": 12151,
    "avg_n": 2,
-   "avg": 65.2
+   "avg": 65.4
   },
   {
    "vendor": "GLM",
@@ -3783,7 +3783,7 @@
    "arena_as": "GLM-4.6V",
    "arena_votes": 2822,
    "avg_n": 1,
-   "avg": 44.1
+   "avg": 44.2
   },
   {
    "vendor": "GLM",
@@ -3911,7 +3911,7 @@
    "arena_as": "GLM-4.7-Flash",
    "arena_votes": 11916,
    "avg_n": 1,
-   "avg": 37.8
+   "avg": 37.9
   },
   {
    "vendor": "GLM",
@@ -4040,7 +4040,7 @@
    "eci": 150.7,
    "eci_ci": [
     148.7,
-    152.8
+    152.7
    ],
    "eci_as": "GLM-5.1",
    "arena": 1465,
@@ -4051,7 +4051,7 @@
    "arena_as": "GLM-5.1",
    "arena_votes": 66739,
    "avg_n": 2,
-   "avg": 81.2
+   "avg": 81.3
   },
   {
    "vendor": "GLM",
@@ -4185,10 +4185,10 @@
    "hf_params": 753.3,
    "license": "other",
    "notes": "比 GLM-5.1 多了索引复用（IndexShare）：78 层里有 57 层沿用前面层的 DSA top-k 选择。",
-   "eci": 157.1,
+   "eci": 157.0,
    "eci_ci": [
-    155.0,
-    159.4
+    154.9,
+    159.3
    ],
    "eci_as": "GLM-5.3",
    "arena": 1481,
@@ -4328,8 +4328,8 @@
    "notes": null,
    "eci": 153.8,
    "eci_ci": [
-    151.9,
-    155.8
+    152.0,
+    155.6
    ],
    "eci_as": "GLM-5.3-Flash",
    "arena": 1476,
@@ -4340,7 +4340,7 @@
    "arena_as": "GLM-5.3-Flash",
    "arena_votes": 57426,
    "avg_n": 2,
-   "avg": 88.1
+   "avg": 88.2
   },
   {
    "vendor": "GigaChat",
@@ -4876,7 +4876,7 @@
    "eci": 141.6,
    "eci_ci": [
     139.1,
-    143.9
+    144.0
    ],
    "eci_as": "Gemma 4 26B A4B",
    "arena": 1438,
@@ -4887,7 +4887,7 @@
    "arena_as": "Gemma 4 26B A4B",
    "arena_votes": 6060,
    "avg_n": 2,
-   "avg": 62.1
+   "avg": 62.2
   },
   {
    "vendor": "Hunyuan",
@@ -5145,7 +5145,7 @@
    "arena_as": "Hy3",
    "arena_votes": 16292,
    "avg_n": 1,
-   "avg": 81.5
+   "avg": 81.6
   },
   {
    "vendor": "Hunyuan",
@@ -7613,7 +7613,7 @@
    "eci": 145.5,
    "eci_ci": [
     143.7,
-    147.3
+    147.2
    ],
    "eci_as": "Kimi K2 Thinking",
    "arena": 1419,
@@ -7881,10 +7881,10 @@
    "hf_params": 1026.9,
    "license": "other",
    "notes": "K2 的语言模型加上 MoonViT 视觉编码器（4 亿参数）。",
-   "eci": 151.6,
+   "eci": 151.7,
    "eci_ci": [
-    149.9,
-    153.4
+    150.0,
+    153.5
    ],
    "eci_as": "Kimi K2.6",
    "arena": 1461,
@@ -7895,7 +7895,7 @@
    "arena_as": "Kimi K2.6",
    "arena_votes": 39419,
    "avg_n": 2,
-   "avg": 81.4
+   "avg": 81.7
   },
   {
    "vendor": "Kimi",
@@ -8014,8 +8014,8 @@
    "notes": null,
    "eci": 158.6,
    "eci_ci": [
-    156.7,
-    160.8
+    156.6,
+    160.7
    ],
    "eci_as": "Kimi K3",
    "arena": 1488,
@@ -8026,7 +8026,7 @@
    "arena_as": "Kimi K3 (Max)",
    "arena_votes": 45111,
    "avg_n": 2,
-   "avg": 97.6
+   "avg": 97.8
   },
   {
    "vendor": "Kimi",
@@ -8143,10 +8143,10 @@
    "hf_params": 2780.1,
    "license": "other",
    "notes": "在 K3 上继续后训练，并把 24 个门控 MLA 全局层换成门控 DSA（加 top-2048 索引器），MoE 配置不变。",
-   "eci": 161.2,
+   "eci": 161.1,
    "eci_ci": [
     158.9,
-    163.7
+    163.5
    ],
    "eci_as": "Kimi K3.1 Pro",
    "arena": 1483,
@@ -11761,7 +11761,7 @@
    "arena_as": "LongCat-Flash-Chat",
    "arena_votes": 11117,
    "avg_n": 1,
-   "avg": 54.8
+   "avg": 54.9
   },
   {
    "vendor": "LongCat",
@@ -12879,10 +12879,10 @@
    "hf_params": 108.6,
    "license": "other",
    "notes": null,
-   "eci": 127.8,
+   "eci": 127.7,
    "eci_ci": [
     124.9,
-    130.3
+    130.2
    ],
    "eci_as": "Llama 4 Scout",
    "arena": 1321,
@@ -12893,7 +12893,7 @@
    "arena_as": "Llama 4 Scout 17B 16E Instruct",
    "arena_votes": 29762,
    "avg_n": 2,
-   "avg": 14.7
+   "avg": 14.6
   },
   {
    "vendor": "Meta",
@@ -13042,7 +13042,7 @@
    "notes": null,
    "eci": 132.2,
    "eci_ci": [
-    129.8,
+    129.9,
     134.3
    ],
    "eci_as": "Llama 4 Maverick",
@@ -13054,7 +13054,7 @@
    "arena_as": "Llama 4 Maverick 17B 128E Instruct",
    "arena_votes": 39384,
    "avg_n": 2,
-   "avg": 22.2
+   "avg": 22.3
   },
   {
    "vendor": "Meta",
@@ -13173,8 +13173,8 @@
    "notes": null,
    "eci": 155.5,
    "eci_ci": [
-    153.3,
-    157.8
+    153.4,
+    157.6
    ],
    "eci_as": "Muse Spark Open",
    "arena": null,
@@ -13182,7 +13182,7 @@
    "arena_as": null,
    "arena_votes": null,
    "avg_n": 1,
-   "avg": 89.2
+   "avg": 89.4
   },
   {
    "vendor": "MiMo",
@@ -13312,7 +13312,7 @@
    "arena_as": "MiMo-V2-Flash (Non-Thinking)",
    "arena_votes": 47653,
    "avg_n": 1,
-   "avg": 50.9
+   "avg": 51.0
   },
   {
    "vendor": "MiMo",
@@ -13455,7 +13455,7 @@
    "arena_as": "MiMo-V2.6-Flash",
    "arena_votes": 30312,
    "avg_n": 1,
-   "avg": 78.1
+   "avg": 78.2
   },
   {
    "vendor": "MiMo",
@@ -13585,7 +13585,7 @@
    "arena_as": "MiMo-V2.5-Pro",
    "arena_votes": 76445,
    "avg_n": 1,
-   "avg": 86.8
+   "avg": 86.9
   },
   {
    "vendor": "MiMo",
@@ -13722,7 +13722,7 @@
    "arena_as": "MiMo-V2.6-Pro",
    "arena_votes": 4047,
    "avg_n": 1,
-   "avg": 94.1
+   "avg": 94.2
   },
   {
    "vendor": "Microsoft",
@@ -14397,7 +14397,7 @@
    "arena_as": "MiniMax-M2.7",
    "arena_votes": 89144,
    "avg_n": 1,
-   "avg": 62.1
+   "avg": 62.2
   },
   {
    "vendor": "MiniMax",
@@ -14519,7 +14519,7 @@
    "eci": 147.8,
    "eci_ci": [
     145.7,
-    150.0
+    149.9
    ],
    "eci_as": "MiniMax-M3",
    "arena": 1434,
@@ -14530,7 +14530,7 @@
    "arena_as": "MiniMax-M3",
    "arena_votes": 77768,
    "avg_n": 2,
-   "avg": 69.7
+   "avg": 69.8
   },
   {
    "vendor": "MiniMax",
@@ -14795,7 +14795,7 @@
    "arena_as": "Mistral Large 3",
    "arena_votes": 88330,
    "avg_n": 1,
-   "avg": 62.1
+   "avg": 62.2
   },
   {
    "vendor": "Mistral",
@@ -15052,7 +15052,7 @@
    "notes": "图文多模态，激活 52B 含嵌入（不含为 49B）。72 层都是带 DSA 索引器的 MLA；每 4 层有一层不加 RoPE，第 39 层起的 9 个这种层直接读第 35 层的 KV。RoPE 频率可学习（LeRoPE）；权重里带一个 DSpark 投机解码草稿头。",
    "eci": 154.6,
    "eci_ci": [
-    151.8,
+    151.9,
     157.4
    ],
    "eci_as": "Mistral Large 4",
@@ -15064,7 +15064,7 @@
    "arena_as": "Mistral Large 4",
    "arena_votes": 10705,
    "avg_n": 2,
-   "avg": 76.6
+   "avg": 76.7
   },
   {
    "vendor": "NC AI",
@@ -15714,7 +15714,7 @@
    "arena_as": "NVIDIA-Nemotron-3.5-Lightning-30B-A3B (NVFP4)",
    "arena_votes": 25011,
    "avg_n": 1,
-   "avg": 31.5
+   "avg": 31.6
   },
   {
    "vendor": "NVIDIA",
@@ -15848,7 +15848,7 @@
    "arena_as": "NVIDIA-Nemotron-3-Super-120B-A12B",
    "arena_votes": 7835,
    "avg_n": 1,
-   "avg": 35.4
+   "avg": 35.5
   },
   {
    "vendor": "NVIDIA",
@@ -16154,7 +16154,7 @@
    "eci": 147.0,
    "eci_ci": [
     144.9,
-    149.2
+    149.1
    ],
    "eci_as": "Nemotron 3 Ultra",
    "arena": 1427,
@@ -16165,7 +16165,7 @@
    "arena_as": "NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)",
    "arena_votes": 11354,
    "avg_n": 2,
-   "avg": 66.9
+   "avg": 67.0
   },
   {
    "vendor": "NVIDIA",
@@ -16422,7 +16422,7 @@
    "arena_as": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)",
    "arena_votes": 4036,
    "avg_n": 1,
-   "avg": 62.1
+   "avg": 62.2
   },
   {
    "vendor": "OpenAI",
@@ -16539,7 +16539,7 @@
    "notes": null,
    "eci": 134.9,
    "eci_ci": [
-    132.3,
+    132.4,
     137.3
    ],
    "eci_as": "gpt-oss-20b",
@@ -16551,7 +16551,7 @@
    "arena_as": "gpt-oss-20b",
    "arena_votes": 10393,
    "avg_n": 2,
-   "avg": 23.5
+   "avg": 23.6
   },
   {
    "vendor": "OpenAI",
@@ -16680,7 +16680,7 @@
    "arena_as": "gpt-oss-120b",
    "arena_votes": 30104,
    "avg_n": 2,
-   "avg": 39.3
+   "avg": 39.4
   },
   {
    "vendor": "Poolside",
@@ -17202,8 +17202,8 @@
    "notes": null,
    "eci": 138.3,
    "eci_ci": [
-    135.8,
-    140.8
+    135.6,
+    140.9
    ],
    "eci_as": "Qwen3-30B-A3B-Thinking (Jul 2025)",
    "arena": 1382,
@@ -17342,10 +17342,10 @@
    "hf_params": 235.1,
    "license": "apache-2.0",
    "notes": null,
-   "eci": 143.2,
+   "eci": 143.3,
    "eci_ci": [
-    141.3,
-    145.1
+    141.4,
+    145.2
    ],
    "eci_as": "Qwen3-235B-A22B-Thinking (Jul 2025)",
    "arena": 1422,
@@ -17356,7 +17356,7 @@
    "arena_as": "Qwen3-235B-A22B-Instruct (2507)",
    "arena_votes": 97518,
    "avg_n": 2,
-   "avg": 60.4
+   "avg": 60.6
   },
   {
    "vendor": "Qwen",
@@ -17482,7 +17482,7 @@
    "arena_as": "Qwen3-Coder-480B-A35B-Instruct",
    "arena_votes": 25143,
    "avg_n": 1,
-   "avg": 48.5
+   "avg": 48.6
   },
   {
    "vendor": "Qwen",
@@ -17753,7 +17753,7 @@
    "arena_as": "Qwen3-Next-80B-A3B-Instruct",
    "arena_votes": 22670,
    "avg_n": 1,
-   "avg": 54.3
+   "avg": 54.4
   },
   {
    "vendor": "Qwen",
@@ -17886,7 +17886,7 @@
    "arena_as": "Qwen3-VL-235B-A22B-Instruct",
    "arena_votes": 11274,
    "avg_n": 1,
-   "avg": 61.1
+   "avg": 61.2
   },
   {
    "vendor": "Qwen",
@@ -18263,10 +18263,10 @@
    "hf_params": 403.4,
    "license": "apache-2.0",
    "notes": null,
-   "eci": 148.0,
+   "eci": 147.9,
    "eci_ci": [
-    145.9,
-    150.1
+    145.8,
+    150.0
    ],
    "eci_as": "Qwen3.5 397B-A17B",
    "arena": 1441,
@@ -18893,7 +18893,7 @@
    "notes": "残差相加按层深缩放：子层输出乘 1/√i，残差乘 √((i−1)/i)。",
    "eci": 150.8,
    "eci_ci": [
-    148.6,
+    148.7,
     153.1
    ],
    "eci_as": "Beam 1.0",
@@ -18905,7 +18905,7 @@
    "arena_as": "Beam 1.0 501B A23B",
    "arena_votes": 3989,
    "avg_n": 2,
-   "avg": 73.8
+   "avg": 73.9
   },
   {
    "vendor": "SKT",
@@ -19935,7 +19935,7 @@
    "arena_as": "Step-3.5-Flash",
    "arena_votes": 59599,
    "avg_n": 1,
-   "avg": 51.4
+   "avg": 51.5
   },
   {
    "vendor": "Step",
@@ -20201,7 +20201,7 @@
    "arena_as": "Step 5 Preview",
    "arena_votes": 12270,
    "avg_n": 1,
-   "avg": 78.6
+   "avg": 78.7
   },
   {
    "vendor": "TeleAI",
@@ -20455,8 +20455,8 @@
    "notes": null,
    "eci": 150.8,
    "eci_ci": [
-    149.0,
-    152.5
+    149.1,
+    152.6
    ],
    "eci_as": "Inkling-Small",
    "arena": 1405,
@@ -20467,7 +20467,7 @@
    "arena_as": "Inkling-Small",
    "arena_votes": 37427,
    "avg_n": 2,
-   "avg": 66.8
+   "avg": 66.9
   },
   {
    "vendor": "Thinking Machines",
@@ -20587,8 +20587,8 @@
    "notes": "文本、图像、音频多模态。全局层不用 RoPE，而用学到的相对位置 logit（只覆盖 1024 个 token 以内的距离）。",
    "eci": 148.4,
    "eci_ci": [
-    146.8,
-    150.1
+    146.9,
+    150.0
    ],
    "eci_as": "Inkling",
    "arena": 1443,
@@ -20599,7 +20599,7 @@
    "arena_as": "Inkling",
    "arena_votes": 55011,
    "avg_n": 2,
-   "avg": 72.7
+   "avg": 72.8
   },
   {
    "vendor": "Trillion Labs",
