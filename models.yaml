@@ -359,6 +359,7 @@
   notes: Ling-3.0-flash 的语言模型加视觉编码器。
   derived:
   - inclusionAI/LingSante-3.1-air-VL
+  - inclusionAI/Ling-3.2-air
 - vendor: Ling
   name: Ling-3.1-flash-1019
   repo: inclusionAI/Ling-3.1-flash-1019
@@ -626,7 +627,7 @@
 - vendor: ERNIE
   name: ERNIE-5.5-Flash
   repo: baidu/ERNIE-5.5-Flash-Base
-  derived: [baidu/ERNIE-5.5-Flash-Base-BF16]
+  derived: [baidu/ERNIE-5.5-Flash-Base-BF16, baidu/ERNIE-5.5-Flash-Preview, baidu/ERNIE-5.5-Flash-Preview-BF16]
   released: 2026-10
   total: 280
   active: 14
@@ -835,7 +836,7 @@
   name: Mellum2.1-12B-A2.5B-Thinking
   repo: JetBrains/Mellum2.1-12B-A2.5B-Thinking
   variants: [JetBrains/Mellum2-12B-A2.5B-Instruct, JetBrains/Mellum2-12B-A2.5B-Thinking]
-  derived: [JetBrains/Mellum2.1-12B-A2.5B-Thinking-MTP]
+  derived: [JetBrains/Mellum2.1-12B-A2.5B-Thinking-MTP, JetBrains/Mellum2.1-12B-A2.5B-Instruct, JetBrains/Mellum2.1-12B-A2.5B-Instruct-MTP]
   released: 2026-05
   total: 12
   active: 2.5
@@ -1002,6 +1003,7 @@
   active: 3
   derived:
   - tencent/Hy-Memory-30B-A3B
+  - tencent/Hy-MT3-30B-A3B
   notes: 翻译专用模型；Hy-Memory 是同一架构的记忆写入模型。
 
 - vendor: TeleAI
@@ -1200,7 +1202,7 @@
 - vendor: KRAFTON
   name: Raon-1 mini preview
   repo: KRAFTON/Raon-1-mini-preview
-  derived: [KRAFTON/Raon-1-mini-preview-nvfp4]
+  derived: [KRAFTON/Raon-1-mini-preview-nvfp4, KRAFTON/Raon-1-mini]
   released: 2026-10
   total: 28.8
   active: 4.3
@@ -1365,6 +1367,8 @@
   released: 2026-11
   total: 279.9
   active:
+  derived:
+  - XingChen-AGI/Xing4.1-Preview-MindSpore
 - vendor: InternLM
   name: Sage-S2.1
   repo: internlm/Sage-S2.1
@@ -1376,4 +1380,46 @@
   repo: internlm/Sage-S2.1-Flash
   released: 2026-11
   total: 321.3
+  active:
+- vendor: ERNIE
+  name: Unlimited-SVG
+  repo: baidu/Unlimited-SVG
+  released: 2026-11
+  total: 3.3
+  active:
+- vendor: Aleph Alpha
+  name: Kolibri-1.1
+  repo: Aleph-Alpha/Kolibri-1.1
+  released: 2026-11
+  total: 75.1
+  active:
+- vendor: GigaChat
+  name: GigaChat4-708B-A41B-base
+  repo: ai-sage/GigaChat4-708B-A41B-base
+  released: 2026-11
+  total: 710.2
+  active: 41.0
+  derived:
+  - ai-sage/GigaChat4-708B-A41B
+  - ai-sage/GigaChat4-708B-A41B-bf16
+- vendor: GigaChat
+  name: GigaChat4-37B-A4B-base
+  repo: ai-sage/GigaChat4-37B-A4B-base
+  released: 2026-11
+  total: 38.3
+  active: 4.0
+  derived:
+  - ai-sage/GigaChat4-37B-A4B-bf16
+  - ai-sage/GigaChat4-37B-A4B
+- vendor: GigaChat
+  name: GigaChat3.5-Omni-432B-A28B
+  repo: ai-sage/GigaChat3.5-Omni-432B-A28B
+  released: 2026-11
+  total: 433.6
+  active: 28.0
+- vendor: InternLM
+  name: Sage-Med-Preview
+  repo: internlm/Sage-Med-Preview
+  released: 2026-11
+  total: 35.3
   active:
