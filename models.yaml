@@ -848,12 +848,17 @@
   total: 78.1
   active: 3.5
 
+  derived:
+  - Aleph-Alpha/Bienenelfe-1
+  - Aleph-Alpha/Bienenelfe-1-BF16
 - vendor: Recursive
   name: flint
   repo: RecursiveSI/flint
   released: 2026-10
   total: 39.8
   active: 2.5
+  derived:
+  - RecursiveSI/flint-v1.1
 - vendor: dots
   name: dots.llm1
   repo: dots-studio/dots.llm1.inst
@@ -1393,6 +1398,8 @@
   released: 2026-11
   total: 75.1
   active:
+  derived:
+  - Aleph-Alpha/Bienenelfe-1.1
 - vendor: GigaChat
   name: GigaChat4-708B-A41B-base
   repo: ai-sage/GigaChat4-708B-A41B-base
@@ -1423,3 +1430,9 @@
   released: 2026-11
   total: 35.3
   active:
+- vendor: Qwen
+  name: Qwen4-35B-A3B
+  repo: Qwen/Qwen4-35B-A3B
+  released: 2026-12
+  total: 56.8
+  active: 3.0
