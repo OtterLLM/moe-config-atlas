@@ -76,6 +76,8 @@
   active: 16
   notes: 另有 196B Engram；激活取 decode 的 16B（prefill 8B）。
 
+  derived:
+  - deepseek-ai/DeepSeek-V4.1-Flash-1214
 - vendor: Kimi
   name: Kimi K2 Thinking
   repo: moonshotai/Kimi-K2-Thinking
@@ -848,12 +850,17 @@
   total: 78.1
   active: 3.5
 
+  derived:
+  - Aleph-Alpha/Bienenelfe-1
+  - Aleph-Alpha/Bienenelfe-1-BF16
 - vendor: Recursive
   name: flint
   repo: RecursiveSI/flint
   released: 2026-10
   total: 39.8
   active: 2.5
+  derived:
+  - RecursiveSI/flint-v1.1
 - vendor: dots
   name: dots.llm1
   repo: dots-studio/dots.llm1.inst
@@ -1393,6 +1400,8 @@
   released: 2026-11
   total: 75.1
   active:
+  derived:
+  - Aleph-Alpha/Bienenelfe-1.1
 - vendor: GigaChat
   name: GigaChat4-708B-A41B-base
   repo: ai-sage/GigaChat4-708B-A41B-base
@@ -1422,4 +1431,28 @@
   repo: internlm/Sage-Med-Preview
   released: 2026-11
   total: 35.3
+  active:
+- vendor: Qwen
+  name: Qwen4-35B-A3B
+  repo: Qwen/Qwen4-35B-A3B
+  released: 2026-12
+  total: 56.8
+  active: 3.0
+- vendor: Ling
+  name: Ling-3.2-flash
+  repo: inclusionAI/Ling-3.2-flash
+  released: 2026-12
+  total: 572.6
+  active:
+- vendor: Aleph Alpha
+  name: Bienenelfe-Mini
+  repo: Aleph-Alpha/Bienenelfe-Mini
+  released: 2026-11
+  total: 11.9
+  active:
+- vendor: InternLM
+  name: Sage-Evolve-35B
+  repo: internlm/Sage-Evolve-35B
+  released: 2026-12
+  total: 36.0
   active:
